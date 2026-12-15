@@ -1,0 +1,17 @@
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.AssemblyInfoInputs.cache
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.AssemblyInfo.cs
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.csproj.CoreCompileInputs.cache
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.sourcelink.json
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/bin/Debug/net11.0/opdracht13
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/bin/Debug/net11.0/opdracht13.deps.json
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/bin/Debug/net11.0/opdracht13.runtimeconfig.json
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/bin/Debug/net11.0/opdracht13.runtimeconfig.dev.json
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/bin/Debug/net11.0/opdracht13.dll
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/bin/Debug/net11.0/opdracht13.pdb
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.dll
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/refint/opdracht13.dll
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.pdb
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.genruntimeconfig.cache
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/ref/opdracht13.dll
+/Users/daniel/RiderProjects/c-sharp-project/opdracht13/obj/Debug/net11.0/opdracht13.csproj.Up2Date
